@@ -21,7 +21,7 @@
     aspect-ratio: aspect-ratio,
     navigation: "mini-slides",
     config-info(
-      logo: image("nju-logo.png"),
+      // logo: image("nju-logo.png"),
     ),
     primary: rgb(77, 0, 153),
     ..args,
